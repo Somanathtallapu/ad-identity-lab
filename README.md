@@ -9,6 +9,8 @@ in the GUI consoles. Commands, errors, and findings are documented as they happe
 
 **Cloud identity:** see [`entra/`](entra/) for the Microsoft Entra ID half of this lab — identity investigation from sign-in logs, Conditional Access policy design, and an automated privileged access review in Graph PowerShell.
 
+**Identity governance:** see [`iga-lab/`](iga-lab/) for a SailPoint-style IGA lab — AD aggregation, correlation to an HR authoritative source, and joiner/mover/leaver detection and remediation.
+
 
 ---
 
