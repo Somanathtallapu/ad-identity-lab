@@ -1,0 +1,8 @@
+EmployeeID,FullName,Department,Title,Status,Manager
+E1001,Priya Sharma,Finance,Financial Analyst,Active,
+E1002,Marcus Lee,IT,Systems Admin,Active,
+E1003,Aarav Patel,Sales,Sales Rep,Active,
+E1004,Nina Okafor,Marketing,Contractor,Active,
+E1005,Tom Riley,Finance,Accountant,Terminated,
+E1006,Sam Desk,IT,Help Desk,Active,
+E1007,Lisa Wong,HR,HR Generalist,Active,
